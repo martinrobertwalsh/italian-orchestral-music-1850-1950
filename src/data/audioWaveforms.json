@@ -99,7 +99,7 @@
       0.0017
     ]
   },
-  "https://archive.org/download/scontrino-sinfonia-marinaresca-sample/Scontrino%20Sinfonia%20Marinaresca%20Sample.mp3": {
+  "https://archive.org/download/scontrino-sinfonia-marinaresca-sample/Scontrino%20Sinfonia%20Marinaresca%20Sample%20Faded.mp3": {
     "peaks": [
       0.4029,
       0.305,
@@ -194,9 +194,9 @@
       0.3856,
       0.8665,
       0.4832,
-      0.3813,
-      0.3845,
-      0.0393
+      0.3445,
+      0.2253,
+      0.0034
     ]
   }
 }
